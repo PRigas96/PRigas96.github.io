@@ -10,6 +10,9 @@
   <meta property="og:image" content="images/t1.png">
   <meta property="og:type" content="website">
   <title>Panagiotis Rigas</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="stylesheet" href="stylesheet.css">
 </head>
 <body>
@@ -78,11 +81,30 @@
       <img class="portrait" src="images/main.png" alt="Portrait of Panagiotis Rigas">
     </section>
 
-    <section aria-labelledby="research">
-      <h2 id="research">Research</h2>
+    <section id="publications" aria-labelledby="research">
+      <div class="research-head">
+        <h2 id="research">Research</h2>
+        <p class="pub-filter" hidden>
+          <button type="button" data-show="selected" aria-pressed="true">Selected</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-show="all" aria-pressed="false">All</button>
+        </p>
+      </div>
+
+      <article class="publication selected">
+        <div class="teaser"><img src="images/teasers/vorolens.jpg" alt="VoroLens teaser" loading="lazy" onerror="this.remove()"></div>
+        <div>
+          <h3>Kinetic Envelope Optimization for Online Multi-Robot Perception</h3>
+          <p class="authors">
+            <strong>Panagiotis Rigas</strong>, Dimitris Koutras, George Ioannakis,
+            Athanasios Ch. Kapoutsis, Ioannis Emiris
+          </p>
+          <p><em>Preprint</em>, 2026</p>
+        </div>
+      </article>
 
       <article class="publication">
-        <div class="year">2026</div>
+        <div class="teaser"><img src="images/teasers/amalthai.png" alt="AmalthAI teaser" loading="lazy" onerror="this.remove()"></div>
         <div>
           <h3>AmalthAI: An Open-Source Computer Vision Platform for Cultural Heritage</h3>
           <p class="authors">
@@ -97,23 +119,24 @@
         </div>
       </article>
 
-      <article class="publication">
-        <div class="year">2026</div>
+      <article class="publication selected">
+        <div class="teaser"><img src="images/teasers/slot-merging.jpg" alt="Slot merging teaser" loading="lazy" onerror="this.remove()"></div>
         <div>
           <h3>When Slots Compete: Slot Merging in Object-Centric Learning</h3>
           <p class="authors">
-            Christos Chatzisavvas<sup>*</sup>, <strong>Panagiotis Rigas<sup>*</sup></strong>,
-            George Ioannakis, Vassilis Katsouros, Nikolaos Mitianoudis
+            Christos Chatzisavvas<sup>*</sup>, <strong>Panagiotis Rigas<sup>*</sup></strong>, Ioannis Chamodrakas,
+            Nikolaos Mitianoudis, Vassilis Katsouros, George Ioannakis
           </p>
           <p><em>Preprint</em>, 2026 <span class="equal-note">(<sup>*</sup> equal contribution)</span></p>
           <p class="paper-links">
             <a href="https://arxiv.org/abs/2603.11246">Paper</a>
+            <a href="https://whenslotscompete.github.io/">Project Page</a>
           </p>
         </div>
       </article>
 
-      <article class="publication">
-        <div class="year">2026</div>
+      <article class="publication selected">
+        <div class="teaser"><img src="images/teasers/neural-voronoi.png" alt="Neural generalized Voronoi diagram teaser" loading="lazy" onerror="this.remove()"></div>
         <div>
           <h3>Neural Approximation of Generalized Voronoi Diagrams</h3>
           <p class="authors"><strong>Panagiotis Rigas</strong>, George Ioannakis, Ioannis Emiris</p>
@@ -123,7 +146,7 @@
       </article>
 
       <article class="publication">
-        <div class="year">2025</div>
+        <div class="teaser"><img src="images/teasers/caa-framework.jpg" alt="Cultural heritage ML framework teaser" loading="lazy" onerror="this.remove()"></div>
         <div>
           <h3>Towards an Easy-to-Use Machine Learning Framework for Cultural Heritage Scientists</h3>
           <p class="authors">
@@ -136,8 +159,8 @@
         </div>
       </article>
 
-      <article class="publication">
-        <div class="year">2025</div>
+      <article class="publication selected">
+        <div class="teaser"><img src="images/teasers/garlic.png" alt="GARLIC teaser" loading="lazy" onerror="this.remove()"></div>
         <div>
           <h3>GARLIC: GAussian Representation LearnIng for spaCe partitioning</h3>
           <p class="authors">
@@ -150,7 +173,7 @@
       </article>
 
       <article class="publication">
-        <div class="year">2024</div>
+        <div class="teaser"><img src="images/teasers/geocluster.png" alt="GeoCluster teaser" loading="lazy" onerror="this.remove()"></div>
         <div>
           <h3>GeoCluster: A Latent Variable Generative Model for Continuous Space Geometric Clustering</h3>
           <p class="authors">
@@ -163,7 +186,7 @@
       </article>
 
       <article class="publication">
-        <div class="year">2023</div>
+        <div class="teaser"><img src="images/teasers/ann-squares.png" alt="Non-Manhattan squares ANN teaser" loading="lazy" onerror="this.remove()"></div>
         <div>
           <h3>Practical Methods for Approximate Nearest Neighbor Search on Non-Manhattan Squares</h3>
           <p class="authors">
@@ -171,14 +194,34 @@
             <strong>Panagiotis Rigas</strong>, Charalampos Tzamos, Andreas Zamanos
           </p>
           <p><em>Computational Geometry: Theory and Applications (CGTA) Workshop</em>, 2023 — Oral <span class="equal-note">(alphabetical author order)</span></p>
-          <p class="paper-links"><a href="https://www.ag.jku.at/conferences/cgta2023/1bookletofAbstractsCGTA2023.pdf#page=56">Paper</a></p>
+          <p class="paper-links">
+            <a href="https://www.ag.jku.at/conferences/cgta2023/1bookletofAbstractsCGTA2023.pdf#page=56">Paper</a>
+            <a href="https://github.com/PRigas96/nMANN">Code</a>
+          </p>
         </div>
       </article>
     </section>
 
-    <footer>
-      <p>Last updated September 2026.</p>
-    </footer>
   </main>
+
+  <script>
+    // Selected / All publication filter. Without JavaScript every paper is shown.
+    (function () {
+      var section = document.getElementById('publications');
+      var filter = section.querySelector('.pub-filter');
+      var buttons = filter.querySelectorAll('button');
+      function show(mode) {
+        section.classList.toggle('show-selected', mode === 'selected');
+        buttons.forEach(function (b) {
+          b.setAttribute('aria-pressed', String(b.dataset.show === mode));
+        });
+      }
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () { show(b.dataset.show); });
+      });
+      filter.hidden = false;
+      show('selected');
+    })();
+  </script>
 </body>
 </html>

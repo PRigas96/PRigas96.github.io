@@ -1,30 +1,16 @@
-# Machine Learning Engineer | AI Researcher
+# Panagiotis Rigas — academic homepage
 
-## <span style="color:#5399F1">About Me</span>
+A lightweight static site for `https://prigas96.github.io/`. It uses plain HTML and CSS, so GitHub Pages can publish it directly without a build step.
 
-I'm an Electrical and Computer Engineer (EECE) graduate from Democritus University of Thrace (DUTh).
+## Publish
 
-I have great interest in Machine Learning, specifically in the field of self-supervised learning and representation learning.
+In the repository settings, open **Pages**, select **Deploy from a branch**, and choose the `main` branch with the `/ (root)` folder. After pushing, GitHub normally publishes the site within a few minutes.
 
-## <span style="color:#5399F1">Skills</span>
+## Update the site
 
-- **Programming Languages**: Python, Matlab.
-- **Machine Learning**: PyTorch, Tensorflow, Scikit-Learn, Numpy....
-- **Tools**: Git, Docker, Linux, Jupyter Notebook, Google Colab....
+- Edit biography, links, and publications in `index.html`.
+- Put site images in `images/` and use relative paths such as `images/profile.jpg`.
+- Add a publication by copying one `<article class="publication">…</article>` block and keeping the list in reverse chronological order.
+- Link a project page only when it is public and complete.
 
-## <span style="color:#5399F1">Education</span>
-
-- Integrated B.S. M.S. , EECE | Democritus University of Thrace w/ Honors (_9.31/10_)
-
-## <span style="color:#5399F1">Work Experience</span>
-
-**Scholarship @ ILSP, Athena R.C. (_June 2022 - November 2023_)**
-
-- GeCoInt 2022: Geometric computing for integrated circuits
-- RANWALK: Development of random walk methods for fast, geometric unknown stochastic modeling of integrated circuits
-- GeCoInt 2023: Development of finite difference methods for large linear systems of equations
-
-## <span style="color:#5399F1">On the Web</span>
-
-- [Gmail](mailto:prigas96@gmail.com)
-- [LinkedIn](https://www.linkedin.com/in/panagiotis-rigas-7a3585204/)
+Project pages should use one unique URL per paper, show the complete abstract in the HTML, and include Google Scholar citation metadata (`citation_title`, one `citation_author` tag per author, and `citation_publication_date`). If the PDF is hosted here, keep it in the same project subdirectory as the abstract page and add `citation_pdf_url`.
